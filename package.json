@@ -1,6 +1,6 @@
 {
   "name": "@localnerve/agent-skills",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "Deterministic generator that compiles a curated rule corpus into tiered agent skills for multiple platforms.",
   "type": "module",
   "private": true,
@@ -19,10 +19,10 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "eslint": "^10.17.0",
-    "globals": "^17.15.0"
+    "globals": "^17.15.1"
   },
   "overrides": {
-    "minimatch": "^11.0.18"
+    "minimatch": "^11.0.21"
   },
   "funding": [
     {
