@@ -1,5 +1,7 @@
 # agent-skills
 
+<img src="https://github.com/localnerve/agent-skills/blob/main/docs/images/agent-skills.webp?raw=true" alt="Agent Skills Project">  
+
 **agent-skills** is a deterministic generator that turns a *curated rule corpus* about
 how a reference repository works into tiered, platform-specific instructions for coding
 agents (VS Code Copilot skills and generic `AGENTS.md` files) — plus the tooling to keep
